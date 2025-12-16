@@ -1,0 +1,12 @@
+# ninja log v5
+55	248	7875794291271294	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	23273d18bf9ffc6f
+249	387	7875794292540912	C:/Users/Etudiant1/Swing Tower/Swing Tower/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/625t2g1f/obj/arm64-v8a/libswappywrapper.so	9fd0ba93f49bd6f5
+20	1208	7875794300812258	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	9557bf38a3df02e2
+33	1218	7875794300978414	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	54b3c118e589176a
+39	1249	7875794301281957	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	610087ef12edee02
+6	1258	7875794301358702	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	158d6260384315fe
+13	1299	7875794301780303	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	de79fca7da100af7
+46	1415	7875794302963637	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5702e53849307a0e
+26	1500	7875794303690691	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	e50beaff56e5616d
+0	1630	7875794304896432	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	9353c8a52e274d0
+1630	1718	7875794306000155	C:/Users/Etudiant1/Swing Tower/Swing Tower/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/625t2g1f/obj/arm64-v8a/libgame.so	4c743eb7e603c67c
